@@ -739,6 +739,156 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'{price} ج.م'**
   String customizerPrice(Object price);
+
+  /// No description provided for @cartTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'سلة المشتريات'**
+  String get cartTitle;
+
+  /// No description provided for @cartEmptyTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'سلتك فارغة'**
+  String get cartEmptyTitle;
+
+  /// No description provided for @cartEmptySub.
+  ///
+  /// In ar, this message translates to:
+  /// **'يبدو أنك لم تضف\nأي شيء إلى سلتك بعد'**
+  String get cartEmptySub;
+
+  /// No description provided for @cartItemSize.
+  ///
+  /// In ar, this message translates to:
+  /// **'المقاس: {size}'**
+  String cartItemSize(Object size);
+
+  /// No description provided for @cartItemColor.
+  ///
+  /// In ar, this message translates to:
+  /// **'اللون: {color}'**
+  String cartItemColor(Object color);
+
+  /// No description provided for @cartItemCustomDesign.
+  ///
+  /// In ar, this message translates to:
+  /// **'تصميم مخصص'**
+  String get cartItemCustomDesign;
+
+  /// No description provided for @cartPrice.
+  ///
+  /// In ar, this message translates to:
+  /// **'{price} ج.م'**
+  String cartPrice(Object price);
+
+  /// No description provided for @cartPromoHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'أدخل كود الخصم'**
+  String get cartPromoHint;
+
+  /// No description provided for @cartPromoApply.
+  ///
+  /// In ar, this message translates to:
+  /// **'تطبيق'**
+  String get cartPromoApply;
+
+  /// No description provided for @cartPromoRemove.
+  ///
+  /// In ar, this message translates to:
+  /// **'إزالة'**
+  String get cartPromoRemove;
+
+  /// No description provided for @cartSubtotal.
+  ///
+  /// In ar, this message translates to:
+  /// **'المجموع الفرعي'**
+  String get cartSubtotal;
+
+  /// No description provided for @cartDiscount.
+  ///
+  /// In ar, this message translates to:
+  /// **'الخصم'**
+  String get cartDiscount;
+
+  /// No description provided for @cartShipping.
+  ///
+  /// In ar, this message translates to:
+  /// **'الشحن'**
+  String get cartShipping;
+
+  /// No description provided for @cartTotal.
+  ///
+  /// In ar, this message translates to:
+  /// **'الإجمالي'**
+  String get cartTotal;
+
+  /// No description provided for @cartProceedCheckout.
+  ///
+  /// In ar, this message translates to:
+  /// **'متابعة الدفع'**
+  String get cartProceedCheckout;
+
+  /// No description provided for @designAbout.
+  ///
+  /// In ar, this message translates to:
+  /// **'عن هذا التصميم'**
+  String get designAbout;
+
+  /// No description provided for @designTags.
+  ///
+  /// In ar, this message translates to:
+  /// **'الوسوم'**
+  String get designTags;
+
+  /// No description provided for @designApply.
+  ///
+  /// In ar, this message translates to:
+  /// **'تطبيق التصميم على منتج'**
+  String get designApply;
+
+  /// No description provided for @designsLibrary.
+  ///
+  /// In ar, this message translates to:
+  /// **'مكتبة التصاميم'**
+  String get designsLibrary;
+
+  /// No description provided for @profileEditAccount.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعديل الحساب'**
+  String get profileEditAccount;
+
+  /// No description provided for @profileMyOrders.
+  ///
+  /// In ar, this message translates to:
+  /// **'طلباتي'**
+  String get profileMyOrders;
+
+  /// No description provided for @profileMyDesigns.
+  ///
+  /// In ar, this message translates to:
+  /// **'تصميماتي'**
+  String get profileMyDesigns;
+
+  /// No description provided for @profileChangeLanguage.
+  ///
+  /// In ar, this message translates to:
+  /// **'تغيير اللغة'**
+  String get profileChangeLanguage;
+
+  /// No description provided for @profileLogout.
+  ///
+  /// In ar, this message translates to:
+  /// **'تسجيل الخروج'**
+  String get profileLogout;
+
+  /// No description provided for @profileErrorLoading.
+  ///
+  /// In ar, this message translates to:
+  /// **'خطأ في تحميل الملف الشخصي'**
+  String get profileErrorLoading;
 }
 
 class _AppLocalizationsDelegate

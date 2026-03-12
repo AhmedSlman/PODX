@@ -1,7 +1,6 @@
-import 'package:equatable/equatable.dart';
 import 'package:podx_flutter/features/customizer/data/model/customizer_model.dart';
 
-class CartItemModel extends Equatable {
+class CartItemModel {
   final String id;
   final String productId;
   final String productName;
@@ -57,16 +56,31 @@ class CartItemModel extends Equatable {
   double get totalPrice => price * quantity;
 
   @override
-  List<Object?> get props => [
-    id,
-    productId,
-    productName,
-    price,
-    imageUrl,
-    quantity,
-    colorId,
-    sizeId,
-    isCustomized,
-    customDesigns,
-  ];
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+
+    return other is CartItemModel &&
+        other.id == id &&
+        other.productId == productId &&
+        other.productName == productName &&
+        other.price == price &&
+        other.imageUrl == imageUrl &&
+        other.quantity == quantity &&
+        other.colorId == colorId &&
+        other.sizeId == sizeId &&
+        other.isCustomized == isCustomized;
+  }
+
+  @override
+  int get hashCode {
+    return id.hashCode ^
+        productId.hashCode ^
+        productName.hashCode ^
+        price.hashCode ^
+        imageUrl.hashCode ^
+        quantity.hashCode ^
+        colorId.hashCode ^
+        sizeId.hashCode ^
+        isCustomized.hashCode;
+  }
 }

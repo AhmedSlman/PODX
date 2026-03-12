@@ -33,7 +33,6 @@ class HomeView extends StatelessWidget {
                   padding: EdgeInsets.symmetric(horizontal: 24, vertical: 16),
                   child: HomeHeaderSection(),
                 ),
-                const SizedBox(height: 16),
                 const BannerSliderSection(),
                 const SizedBox(height: 32),
                 const Padding(

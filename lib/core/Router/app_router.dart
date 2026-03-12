@@ -5,11 +5,14 @@ import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';
 
 import 'package:podx_flutter/core/extensions/l10n_extension.dart';
 import 'package:podx_flutter/core/utils/extensions.dart';
+import 'package:podx_flutter/features/profile/router/profile_router.dart';
 
 import 'router_names.dart';
 import 'package:podx_flutter/features/auth/router/auth_router.dart';
 import 'package:podx_flutter/features/home/router/home_router.dart';
 import 'package:podx_flutter/features/customizer/router/customizer_router.dart';
+import 'package:podx_flutter/features/cart/router/cart_router.dart';
+import 'package:podx_flutter/features/designs/router/designs_router.dart';
 import 'package:podx_flutter/features/home/presentation/views/home_layout.dart';
 
 /// GoRouter configuration
@@ -17,8 +20,6 @@ class AppRouter {
   static String initialRoute = AppRoutes.splash;
 
   static final GlobalKey<NavigatorState> navigatorKey =
-      GlobalKey<NavigatorState>();
-  static final GlobalKey<NavigatorState> _shellNavigatorKey =
       GlobalKey<NavigatorState>();
 
   static final GoRouter router = GoRouter(
@@ -33,12 +34,19 @@ class AppRouter {
       ...CustomizerRouter.routes,
 
       // Main app layout with bottom navigation
-      ShellRoute(
-        navigatorKey: _shellNavigatorKey,
-        builder: (context, state, child) => HomeLayout(child: child),
-        routes: [
-          ...HomeRouter.routes,
-          // Add placeholders for other tabs if they have routes
+      StatefulShellRoute.indexedStack(
+        builder: (context, state, navigationShell) {
+          return HomeLayout(navigationShell: navigationShell);
+        },
+        branches: [
+          // Branch 0: Home
+          StatefulShellBranch(routes: HomeRouter.routes),
+          // Branch 1: Designs Library
+          StatefulShellBranch(routes: DesignsRouter.routes),
+          // Branch 2: Cart
+          StatefulShellBranch(routes: CartRouter.routes),
+          // Branch 3: Profile
+          StatefulShellBranch(routes: ProfileRouter.routes),
         ],
       ),
     ],

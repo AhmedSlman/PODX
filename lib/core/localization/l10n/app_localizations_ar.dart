@@ -332,4 +332,85 @@ class AppLocalizationsAr extends AppLocalizations {
   String customizerPrice(Object price) {
     return '$price ج.م';
   }
+
+  @override
+  String get cartTitle => 'سلة المشتريات';
+
+  @override
+  String get cartEmptyTitle => 'سلتك فارغة';
+
+  @override
+  String get cartEmptySub => 'يبدو أنك لم تضف\nأي شيء إلى سلتك بعد';
+
+  @override
+  String cartItemSize(Object size) {
+    return 'المقاس: $size';
+  }
+
+  @override
+  String cartItemColor(Object color) {
+    return 'اللون: $color';
+  }
+
+  @override
+  String get cartItemCustomDesign => 'تصميم مخصص';
+
+  @override
+  String cartPrice(Object price) {
+    return '$price ج.م';
+  }
+
+  @override
+  String get cartPromoHint => 'أدخل كود الخصم';
+
+  @override
+  String get cartPromoApply => 'تطبيق';
+
+  @override
+  String get cartPromoRemove => 'إزالة';
+
+  @override
+  String get cartSubtotal => 'المجموع الفرعي';
+
+  @override
+  String get cartDiscount => 'الخصم';
+
+  @override
+  String get cartShipping => 'الشحن';
+
+  @override
+  String get cartTotal => 'الإجمالي';
+
+  @override
+  String get cartProceedCheckout => 'متابعة الدفع';
+
+  @override
+  String get designAbout => 'عن هذا التصميم';
+
+  @override
+  String get designTags => 'الوسوم';
+
+  @override
+  String get designApply => 'تطبيق التصميم على منتج';
+
+  @override
+  String get designsLibrary => 'مكتبة التصاميم';
+
+  @override
+  String get profileEditAccount => 'تعديل الحساب';
+
+  @override
+  String get profileMyOrders => 'طلباتي';
+
+  @override
+  String get profileMyDesigns => 'تصميماتي';
+
+  @override
+  String get profileChangeLanguage => 'تغيير اللغة';
+
+  @override
+  String get profileLogout => 'تسجيل الخروج';
+
+  @override
+  String get profileErrorLoading => 'خطأ في تحميل الملف الشخصي';
 }

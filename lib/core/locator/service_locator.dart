@@ -13,6 +13,9 @@ import '../cache/cache_helper.dart';
 // Import feature DI setups
 import '../../features/home/di/home_di.dart';
 import '../../features/customizer/di/customizer_di.dart';
+import '../../features/cart/di/cart_di.dart';
+import '../../features/designs/di/designs_di.dart';
+import '../../features/profile/di/profile_page_di.dart';
 
 /// Global service locator instance
 final GetIt sl = GetIt.instance;
@@ -54,5 +57,8 @@ class ServiceLocator {
     // AuthDI.setup();
     HomeDI.init();
     CustomizerDI.init();
+    setupCartDI();
+    initDesignsDI();
+    setupProfilePageDI();
   }
 }

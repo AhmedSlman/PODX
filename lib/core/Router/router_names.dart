@@ -18,6 +18,7 @@ abstract class AppRoutes {
   static const String specialRequest = '/special-request';
   static const String picLocation = '/pick-location';
   static const String customizer = '/customizer';
+  static const String cart = '/cart';
 
   // ==================== EVENTS & OFFERS ====================
   static const String eventsOffers = '/events-offers';

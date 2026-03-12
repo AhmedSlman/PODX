@@ -334,4 +334,86 @@ class AppLocalizationsEn extends AppLocalizations {
   String customizerPrice(Object price) {
     return 'LE $price';
   }
+
+  @override
+  String get cartTitle => 'My Cart';
+
+  @override
+  String get cartEmptyTitle => 'Your cart is empty';
+
+  @override
+  String get cartEmptySub =>
+      'Looks like you haven\'t added\nanything to your cart yet';
+
+  @override
+  String cartItemSize(Object size) {
+    return 'Size: $size';
+  }
+
+  @override
+  String cartItemColor(Object color) {
+    return 'Color: $color';
+  }
+
+  @override
+  String get cartItemCustomDesign => 'Custom Design';
+
+  @override
+  String cartPrice(Object price) {
+    return 'LE $price';
+  }
+
+  @override
+  String get cartPromoHint => 'Enter Promo Code';
+
+  @override
+  String get cartPromoApply => 'Apply';
+
+  @override
+  String get cartPromoRemove => 'Remove';
+
+  @override
+  String get cartSubtotal => 'Subtotal';
+
+  @override
+  String get cartDiscount => 'Discount';
+
+  @override
+  String get cartShipping => 'Shipping';
+
+  @override
+  String get cartTotal => 'Total';
+
+  @override
+  String get cartProceedCheckout => 'Proceed to Checkout';
+
+  @override
+  String get designAbout => 'About this design';
+
+  @override
+  String get designTags => 'Tags';
+
+  @override
+  String get designApply => 'Apply Design to Product';
+
+  @override
+  String get designsLibrary => 'Designs Library';
+
+  @override
+  String get profileEditAccount => 'Edit Account';
+
+  @override
+  String get profileMyOrders => 'My Orders';
+
+  @override
+  String get profileMyDesigns => 'My Designs';
+
+  @override
+  String get profileChangeLanguage => 'Change Language';
+
+  @override
+  String get profileLogout => 'Logout';
+
+  @override
+  String get profileErrorLoading => 'Error loading profile';
 }
